@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">OnePlus Island</string>
+    <string name="switch_label">Island Live Alert</string>
+    <string name="channel">Island status</string>
+    <string name="running" translatable="false">•</string>
+    <string name="open_switch">Tap to open the switch</string>
+    <string name="permission">Allow notifications to turn on Island. Tap for settings.</string>
+    <string name="promotion">Live Updates are disabled. Tap to check notification settings.</string>
+    <string name="ordinary">Standard notification only. Android hasn’t promoted this status to a Live Update.</string>
+    <string name="promoted">Android promoted this Live Update. OxygenOS controls where it appears.</string>
+    <string name="missing">The notification was removed. Turn the switch off and on to post it again.</string>
+</resources>

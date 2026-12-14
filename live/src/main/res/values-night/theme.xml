@@ -1,0 +1,9 @@
+<resources>
+    <style name="IslandTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#74DFCC</item>
+        <item name="android:windowBackground">#101413</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <color name="surface">#202624</color>
+</resources>
