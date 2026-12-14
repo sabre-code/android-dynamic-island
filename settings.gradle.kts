@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "OnePlus Island"
+rootProject.name = "Live Island"
 include(":live")

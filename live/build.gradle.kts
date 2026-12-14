@@ -11,8 +11,8 @@ android {
         applicationId = "com.oneplusisland.app"
         minSdk = 36
         targetSdk = 36
-        versionCode = 7
-        versionName = "2.2"
+        versionCode = 8
+        versionName = "2.3"
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17

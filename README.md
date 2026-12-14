@@ -1,30 +1,27 @@
-# Island for Android 16+
+# Live Island • Dynamic Island for Android 16+
 
-A one-switch Kotlin app for native Android Live Updates. It uses Android’s public notification APIs and **works independently of OnePlus APIs**. The installed name is OnePlus Island for historical reasons.
+Turn a native Android Live Update on or off with one switch. On supported phones, the alert appears as a small capsule around the front camera. Live Island uses Android’s notification APIs and needs no overlay permission.
 
-## Install on Android 16 or newer
+**[Download Live Island 2.3 APK](https://github.com/sabre-code/android-dynamic-island/raw/refs/heads/main/downloads/Live-Island-2.3.apk)** · [SHA-256 checksums](downloads/SHA256SUMS)
 
-**[Download Island 2.2 APK](https://github.com/sabre-code/oneplus-island/raw/refs/heads/main/downloads/Island-2.2.apk)** · [SHA-256 checksum](downloads/SHA256SUMS)
+![Dynamic Island-style Android Live Update with a toggle icon and a single dot](docs/preview.png)
 
-Open the downloaded APK and follow Android’s installation prompts. Keep Play Protect enabled. If installation is blocked, stop and review the warning. The installed app is called **OnePlus Island**.
+*Illustration based on a device screenshot, with surrounding details blurred for privacy. The phone controls the capsule’s appearance.*
 
-This experimental APK is non-debuggable and uses the development signing certificate from the earlier 2.x builds. The private key is excluded from this repository. Future updates signed with another key will require uninstalling this build first.
+## Will it work on my phone?
 
-![Earlier Island switch and OxygenOS Live Alert with surrounding details blurred](docs/preview.png)
+Live Island requires **Android 16 or newer** (API 36+). It uses public Android APIs across brands. Your phone decides whether to promote the notification and whether to show a camera capsule, a status bar chip or a regular notification. Support for swiping between alerts varies by device.
 
-*Illustration recreated from earlier screenshots with personal details blurred. Version 2.2 calls the switch “Island Live Alert” and replaces “Island is on” with a dot.*
+## Install and use
 
-## Compatibility
+1. Download the APK and follow Android’s installation prompts. Keep Play Protect enabled. If installation is blocked, stop and review the warning.
+2. Open **Live Island**, turn on **Island Live Alert** and allow notifications.
+3. If prompted, tap the status message to check Live Updates or Live Alerts in system settings.
+4. Tap the notification to reopen the switch. Turn it off to cancel the alert.
 
-Version 2.2 requires Android 16 (API 36) or newer. A OnePlus 13R running OxygenOS displayed a camera capsule during testing of an earlier 2.x build. Other devices may show a status chip, a lock-screen notification or only an ordinary notification. The phone decides whether to promote the update, how it looks and whether swiping between alerts is available. A static switch status may be ineligible for promotion.
+The app checks Android’s promotion flag after posting and on reopening. If you dismiss the notification, switch off and on to post it again. The app does not start automatically after reboot.
 
-## Use
-
-1. Open OnePlus Island, turn on **Island Live Alert** and allow notifications.
-2. If prompted, tap the status message to check Live Updates or Live Alerts in system settings.
-3. Tap the notification to reopen the switch. Turn it off to cancel the alert.
-
-The app checks Android’s promotion flag after posting and when reopened. It cannot confirm that the phone is drawing a camera capsule. The compact title is a single dot. The animation runs inside the app. If you dismiss the notification, switch off and on to post it again. The app does not start automatically after reboot.
+Version 2.3 updates the app name and retains the existing package ID for in-place upgrades. The APK is non-debuggable and uses the same development signing certificate as earlier 2.x builds. The private key is excluded from this repository.
 
 ## Build and test
 

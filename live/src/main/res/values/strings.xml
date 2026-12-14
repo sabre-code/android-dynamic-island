@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">OnePlus Island</string>
+    <string name="app_name">Live Island</string>
     <string name="switch_label">Island Live Alert</string>
     <string name="channel">Island status</string>
     <string name="running" translatable="false">•</string>
